@@ -1,0 +1,24 @@
+{% extends 'home.html' %}
+
+{% load static %}
+{% block content %}
+<style>
+  .f_name{
+    background-color: rgba(240, 240, 240, 0);
+    width: 100%;
+    margin: auto;
+  }
+
+</style>
+
+
+  <h2>Register</h2>
+
+
+ <form action="{% url 'home' %}" method="post">
+    <h2>Registartion Form</h2>
+    {% csrf_token %}
+    {{form.as_p}}
+    <button type="submit">submit</button>
+</form>
+{% endblock %}

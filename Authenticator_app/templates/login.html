@@ -1,0 +1,13 @@
+{% extends 'home.html' %}
+
+{% block content %}
+
+<form action="{% url 'home' %}" method="post">
+    <h2>Authentication Form</h2>
+    {% csrf_token %}
+    {{form.as_p}}
+    <button type="submit">submit</button>
+</form>
+
+
+{% endblock %}
